@@ -15,3 +15,6 @@ Route::prefix('catalog')->name('catalog.')->controller(CatalogController::class)
     Route::get('/code/{code}', 'byCode')->where('code', '[A-Z]{2}-[0-9]{4}')->name('code');
     Route::get('/{id}', 'show')->whereNumber('id')->name('show');
 });
+
+Route::get('/feedback', [PageController::class, 'feedbackForm'])->name('feedback.form');
+Route::post('/feedback', [PageController::class, 'feedbackSend'])->name('feedback.send');
