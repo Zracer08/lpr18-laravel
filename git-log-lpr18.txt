@@ -1,0 +1,117 @@
+commit b3056a8d84c11905492d1f7d079ea38ec602fb82
+Author: Темирбек Ахат <219256069+Zracer08@users.noreply.github.com>
+Date:   2026-12-21 10:32:59 +0500
+
+    ЛПР18 п.6: обратная связь с CSRF и тесты
+
+ app/Http/Controllers/PageController.php | 22 ++++++++++++++++++++++
+ resources/views/feedback.blade.php      | 12 ++++++++++++
+ routes/web.php                          |  3 +++
+ tests/Feature/ExampleTest.php           | 17 +++++++++++++----
+ tests/Unit/ExampleTest.php              | 14 --------------
+ 5 files changed, 50 insertions(+), 18 deletions(-)
+
+commit 6637d5dc7cb20f28f168998e64d4857d7781ff4d
+Author: Темирбек Ахат <219256069+Zracer08@users.noreply.github.com>
+Date:   2026-12-21 10:32:31 +0500
+
+    ЛПР18 п.5: шаблоны Blade и страница 404
+
+ public/style.css                           | 34 ++++++++++++++++++++++++++++++
+ resources/views/catalog/airports.blade.php | 10 +++++++++
+ resources/views/catalog/index.blade.php    | 29 +++++++++++++++++++++++++
+ resources/views/catalog/show.blade.php     | 14 ++++++++++++
+ resources/views/catalog/stats.blade.php    | 11 ++++++++++
+ resources/views/errors/404.blade.php       |  7 ++++++
+ resources/views/layouts/app.blade.php      | 18 ++++++++++++++++
+ 7 files changed, 123 insertions(+)
+
+commit 08667077dce83e937ff5a55db6e226e7f83e3cf7
+Author: Темирбек Ахат <219256069+Zracer08@users.noreply.github.com>
+Date:   2026-12-21 10:32:06 +0500
+
+    ЛПР18 п.4: каталог пяти рейсов, маршруты и статистика
+
+ app/Http/Controllers/CatalogController.php | 72 ++++++++++++++++++++++++++++++
+ resources/views/welcome.blade.php          |  1 -
+ routes/web.php                             | 14 ++++--
+ 3 files changed, 83 insertions(+), 4 deletions(-)
+
+commit 02613082363be1108e25202016372a08bdc9bf53
+Author: Темирбек Ахат <219256069+Zracer08@users.noreply.github.com>
+Date:   2026-12-21 10:31:41 +0500
+
+    ЛПР18 п.3: приветствие с поддержкой кириллицы
+
+ routes/web.php | 2 ++
+ 1 file changed, 2 insertions(+)
+
+commit 0e7fa7be51595caebb1d3aa34e7c2abe868d63e2
+Author: Темирбек Ахат <219256069+Zracer08@users.noreply.github.com>
+Date:   2026-12-21 10:31:40 +0500
+
+    ЛПР18 п.2: персональные параметры
+
+ .env.example   | 8 ++++++--
+ config/lab.php | 8 +++++++-
+ 2 files changed, 13 insertions(+), 3 deletions(-)
+
+commit affc4bca0a103b55920ded365a8f678328356402
+Author: Темирбек Ахат <219256069+Zracer08@users.noreply.github.com>
+Date:   2026-12-21 10:31:24 +0500
+
+    ЛПР18 п.1: установка Laravel
+
+ .editorconfig                                      |   18 +
+ .env.example                                       |   18 +
+ .gitattributes                                     |   11 +
+ .gitignore                                         |   24 +
+ README.md                                          |    1 +
+ app/Http/Controllers/Controller.php                |    8 +
+ app/Models/User.php                                |   33 +
+ app/Providers/AppServiceProvider.php               |   19 +
+ artisan                                            |   15 +
+ bootstrap/app.php                                  |   18 +
+ bootstrap/cache/.gitignore                         |    2 +
+ bootstrap/providers.php                            |    7 +
+ composer.json                                      |   86 +
+ composer.lock                                      | 8589 ++++++++++++++++++++
+ config/app.php                                     |   36 +
+ config/auth.php                                    |   38 +
+ config/cache.php                                   |   80 +
+ config/database.php                                |  138 +
+ config/filesystems.php                             |   45 +
+ config/lab.php                                     |    3 +
+ config/logging.php                                 |   96 +
+ config/mail.php                                    |   73 +
+ config/queue.php                                   |   80 +
+ config/services.php                                |   26 +
+ config/session.php                                 |   42 +
+ database/.gitignore                                |    1 +
+ database/factories/UserFactory.php                 |   32 +
+ .../0001_01_01_000000_create_users_table.php       |   44 +
+ .../0001_01_01_000001_create_cache_table.php       |   30 +
+ .../0001_01_01_000002_create_jobs_table.php        |   52 +
+ database/seeders/DatabaseSeeder.php                |   21 +
+ phpunit.xml                                        |   36 +
+ public/.htaccess                                   |   21 +
+ public/favicon.ico                                 |    0
+ public/index.php                                   |   16 +
+ public/robots.txt                                  |    2 +
+ resources/views/welcome.blade.php                  |    1 +
+ routes/console.php                                 |    1 +
+ routes/web.php                                     |    7 +
+ storage/app/.gitignore                             |    4 +
+ storage/app/private/.gitignore                     |    2 +
+ storage/app/public/.gitignore                      |    2 +
+ storage/framework/.gitignore                       |    9 +
+ storage/framework/cache/.gitignore                 |    3 +
+ storage/framework/cache/data/.gitignore            |    2 +
+ storage/framework/sessions/.gitignore              |    2 +
+ storage/framework/testing/.gitignore               |    2 +
+ storage/framework/views/.gitignore                 |    2 +
+ storage/logs/.gitignore                            |    2 +
+ tests/Feature/ExampleTest.php                      |   16 +
+ tests/TestCase.php                                 |   10 +
+ tests/Unit/ExampleTest.php                         |   14 +
+ 52 files changed, 9840 insertions(+)
